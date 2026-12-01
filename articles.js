@@ -499,4 +499,10 @@ window.CONNECT_ARTICLES = [
       }
     ]
   }
-];
+ ];
+
+/* Keep the shared article library in the same order as the consultancy pillars. */
+window.CONNECT_ARTICLES.sort((a,b)=>{
+  const pillarOrder={"business-development":1,"customer-experience":2,"finance":3};
+  return (pillarOrder[a.key]||99)-(pillarOrder[b.key]||99);
+});
