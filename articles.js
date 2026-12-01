@@ -172,7 +172,7 @@ window.CONNECT_ARTICLES = [
   },
   {
     "slug": "weekly-cash-flow-forecast",
-    "category": "Finance Consultancy",
+    "category": "Financial Consultancy",
     "key": "finance",
     "date": "19 November 2026",
     "readTime": "5 min read",
@@ -208,7 +208,7 @@ window.CONNECT_ARTICLES = [
   },
   {
     "slug": "ifrs-for-smes-2027-preparation",
-    "category": "Finance Consultancy",
+    "category": "Financial Consultancy",
     "key": "finance",
     "date": "19 November 2026",
     "readTime": "5 min read",
@@ -255,7 +255,7 @@ window.CONNECT_ARTICLES = [
   },
   {
     "slug": "investment-readiness-quality-financial-information",
-    "category": "Finance Consultancy",
+    "category": "Financial Consultancy",
     "key": "finance",
     "date": "19 November 2026",
     "readTime": "4 min read",
@@ -297,7 +297,7 @@ window.CONNECT_ARTICLES = [
   },
   {
     "slug": "cost-analysis-protecting-margin",
-    "category": "Finance Consultancy",
+    "category": "Financial Consultancy",
     "key": "finance",
     "date": "19 November 2026",
     "readTime": "4 min read",
