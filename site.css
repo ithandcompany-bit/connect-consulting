@@ -1197,3 +1197,8 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
 .brand-name{color:transparent!important;font-size:0!important;line-height:0!important}
 .brand-name::before{color:var(--navy)!important;line-height:1.12!important}
 .footer-brand-link .brand-name::before{color:#fff!important}
+
+/* Final preview wordmark uses the explicit short brand text from each page. */
+.brand-name{font-size:15px!important;line-height:1.12!important;letter-spacing:.015em!important;color:var(--navy)!important}
+.brand-name::before{content:none!important;display:none!important}
+.footer-brand-link .brand-name{color:#fff!important}
