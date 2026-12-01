@@ -1182,3 +1182,13 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
   body .insights-hero h1,
   body .article-hero h1{font-size:30px!important}
 }
+
+
+/* Brand preview: brighter gold details and the shorter display name. */
+:root{--gold:#d2aa5d}
+.brand-name{font-size:0!important;letter-spacing:0!important}
+.brand-name::before{content:"Connect Consulting";display:block;font:800 15px/1.12 var(--display);letter-spacing:.015em;color:inherit}
+.brand-name small{display:none!important}
+.brand-mark:after{width:10px;height:10px;right:4px;top:4px;box-shadow:0 0 0 2px #d2aa5d30}
+.eyebrow:before{height:2px}
+.service-number{color:#b98a36}
