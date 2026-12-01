@@ -1202,3 +1202,40 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
 .brand-name{font-size:15px!important;line-height:1.12!important;letter-spacing:.015em!important;color:var(--navy)!important}
 .brand-name::before{content:none!important;display:none!important}
 .footer-brand-link .brand-name{color:#fff!important}
+
+
+/* Preview refinement: slightly larger titles and clearer gold accents. */
+:root{--gold:#d7b35e}
+body .home-hero h1{font-size:35px!important;line-height:1.2!important}
+body .page-hero h1,
+body .insights-hero h1,
+body .article-hero h1{font-size:33px!important;line-height:1.2!important}
+body .section-head h2,
+body .insights-feature-copy h2,
+body .about-cta h2,
+body .insights-cta h2{font-size:clamp(35px,calc(4vw + 2px),50px)!important}
+body .service-sticky h2{font-size:clamp(27px,3vw,37px)!important}
+body .service-detail h2{font-size:clamp(25px,2.3vw,30px)!important}
+body .article-body h2{font-size:25px!important}
+body .topic-copy h3{font-size:20px!important}
+body .subservice-copy h3{font-size:19px!important}
+body .step h3{font-size:22px!important}
+body .purpose-card h3{font-size:clamp(22px,calc(2.3vw + 1px),29px)!important}
+.hero h1 span,.home-hero h1 span{color:#e5c574!important}
+.eyebrow:before{width:31px;height:2px;background:var(--gold)}
+.brand-mark:after{width:11px;height:11px;background:var(--gold);box-shadow:0 0 0 3px #d7b35e35}
+.service-card{border-top:2px solid var(--gold)}
+.service-number{color:#a87520}
+.service-icon{border-color:#d7b35e80}
+@media(max-width:700px){
+  body .home-hero h1{font-size:34px!important}
+  body .page-hero h1,
+  body .insights-hero h1,
+  body .article-hero h1{font-size:32px!important}
+  body .section-head h2,
+  body .insights-feature-copy h2,
+  body .about-cta h2,
+  body .insights-cta h2{font-size:clamp(30px,calc(6vw + 2px),38px)!important}
+  body .subservice-copy h3{font-size:16px!important}
+  body .step h3{font-size:21px!important}
+}
