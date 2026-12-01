@@ -1192,3 +1192,8 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
 .brand-mark:after{width:10px;height:10px;right:4px;top:4px;box-shadow:0 0 0 2px #d2aa5d30}
 .eyebrow:before{height:2px}
 .service-number{color:#b98a36}
+
+/* Ensure the original wordmark text stays visually hidden in the preview. */
+.brand-name{color:transparent!important;font-size:0!important;line-height:0!important}
+.brand-name::before{color:var(--navy)!important;line-height:1.12!important}
+.footer-brand-link .brand-name::before{color:#fff!important}
