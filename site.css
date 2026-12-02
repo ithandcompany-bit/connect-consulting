@@ -1239,3 +1239,6 @@ body .purpose-card h3{font-size:clamp(22px,calc(2.3vw + 1px),29px)!important}
   body .subservice-copy h3{font-size:16px!important}
   body .step h3{font-size:21px!important}
 }
+
+/* The home hero emphasizes its second phrase with <em> rather than <span>. */
+.hero h1 em,.home-hero h1 em{color:#e5c574!important;font-style:normal}
