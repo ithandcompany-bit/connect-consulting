@@ -1242,3 +1242,17 @@ body .purpose-card h3{font-size:clamp(22px,calc(2.3vw + 1px),29px)!important}
 
 /* The home hero emphasizes its second phrase with <em> rather than <span>. */
 .hero h1 em,.home-hero h1 em{color:#e5c574!important;font-style:normal}
+
+
+/* Stronger gold pass: carry the accent through page labels, cards and controls. */
+:root{--gold:#d9b45e}
+.eyebrow{color:#94651f}
+.hero .eyebrow,.page-hero .eyebrow,.approach .eyebrow,.service-sticky .eyebrow,.about-cta .eyebrow,.insights-cta .eyebrow{color:#e8ca7e}
+.eyebrow:before{width:34px;height:3px;background:var(--gold)}
+.service-card{border-top:4px solid var(--gold);background:linear-gradient(180deg,#fbf4e5 0,#fff 58px)}
+.service-number{color:#8e601a}
+.service-icon{border-color:#d9b45e;background:#fbf4e5;color:#94651f}
+.step .num,.hero-note i{color:#e8ca7e;background:var(--gold)}
+.hero .button-outline{border-color:#d9b45e;color:#f2dfb0}
+.case .tag{color:#795411;background:#f8edcf}
+@media(max-width:700px){.service-card{background:linear-gradient(180deg,#fbf4e5 0,#fff 58px)}}
