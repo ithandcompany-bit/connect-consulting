@@ -1182,3 +1182,77 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
   body .insights-hero h1,
   body .article-hero h1{font-size:30px!important}
 }
+
+
+/* Brand preview: brighter gold details and the shorter display name. */
+:root{--gold:#d2aa5d}
+.brand-name{font-size:0!important;letter-spacing:0!important}
+.brand-name::before{content:"Connect Consulting";display:block;font:800 15px/1.12 var(--display);letter-spacing:.015em;color:inherit}
+.brand-name small{display:none!important}
+.brand-mark:after{width:10px;height:10px;right:4px;top:4px;box-shadow:0 0 0 2px #d2aa5d30}
+.eyebrow:before{height:2px}
+.service-number{color:#b98a36}
+
+/* Ensure the original wordmark text stays visually hidden in the preview. */
+.brand-name{color:transparent!important;font-size:0!important;line-height:0!important}
+.brand-name::before{color:var(--navy)!important;line-height:1.12!important}
+.footer-brand-link .brand-name::before{color:#fff!important}
+
+/* Final preview wordmark uses the explicit short brand text from each page. */
+.brand-name{font-size:15px!important;line-height:1.12!important;letter-spacing:.015em!important;color:var(--navy)!important}
+.brand-name::before{content:none!important;display:none!important}
+.footer-brand-link .brand-name{color:#fff!important}
+
+
+/* Preview refinement: slightly larger titles and clearer gold accents. */
+:root{--gold:#d7b35e}
+body .home-hero h1{font-size:35px!important;line-height:1.2!important}
+body .page-hero h1,
+body .insights-hero h1,
+body .article-hero h1{font-size:33px!important;line-height:1.2!important}
+body .section-head h2,
+body .insights-feature-copy h2,
+body .about-cta h2,
+body .insights-cta h2{font-size:clamp(35px,calc(4vw + 2px),50px)!important}
+body .service-sticky h2{font-size:clamp(27px,3vw,37px)!important}
+body .service-detail h2{font-size:clamp(25px,2.3vw,30px)!important}
+body .article-body h2{font-size:25px!important}
+body .topic-copy h3{font-size:20px!important}
+body .subservice-copy h3{font-size:19px!important}
+body .step h3{font-size:22px!important}
+body .purpose-card h3{font-size:clamp(22px,calc(2.3vw + 1px),29px)!important}
+.hero h1 span,.home-hero h1 span{color:#e5c574!important}
+.eyebrow:before{width:31px;height:2px;background:var(--gold)}
+.brand-mark:after{width:11px;height:11px;background:var(--gold);box-shadow:0 0 0 3px #d7b35e35}
+.service-card{border-top:2px solid var(--gold)}
+.service-number{color:#a87520}
+.service-icon{border-color:#d7b35e80}
+@media(max-width:700px){
+  body .home-hero h1{font-size:34px!important}
+  body .page-hero h1,
+  body .insights-hero h1,
+  body .article-hero h1{font-size:32px!important}
+  body .section-head h2,
+  body .insights-feature-copy h2,
+  body .about-cta h2,
+  body .insights-cta h2{font-size:clamp(30px,calc(6vw + 2px),38px)!important}
+  body .subservice-copy h3{font-size:16px!important}
+  body .step h3{font-size:21px!important}
+}
+
+/* The home hero emphasizes its second phrase with <em> rather than <span>. */
+.hero h1 em,.home-hero h1 em{color:#e5c574!important;font-style:normal}
+
+
+/* Stronger gold pass: carry the accent through page labels, cards and controls. */
+:root{--gold:#d9b45e}
+.eyebrow{color:#94651f}
+.hero .eyebrow,.page-hero .eyebrow,.approach .eyebrow,.service-sticky .eyebrow,.about-cta .eyebrow,.insights-cta .eyebrow{color:#e8ca7e}
+.eyebrow:before{width:34px;height:3px;background:var(--gold)}
+.service-card{border-top:4px solid var(--gold);background:linear-gradient(180deg,#fbf4e5 0,#fff 58px)}
+.service-number{color:#8e601a}
+.service-icon{border-color:#d9b45e;background:#fbf4e5;color:#94651f}
+.step .num,.hero-note i{color:#e8ca7e;background:var(--gold)}
+.hero .button-outline{border-color:#d9b45e;color:#f2dfb0}
+.case .tag{color:#795411;background:#f8edcf}
+@media(max-width:700px){.service-card{background:linear-gradient(180deg,#fbf4e5 0,#fff 58px)}}
