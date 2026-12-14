@@ -55,8 +55,8 @@
         "headline":article.title,
         "description":article.excerpt,
         "image":[imageUrl],
-        "author":{"@type":"Organization","name":"Connect-Consulting Company Ltd"},
-        "publisher":{"@type":"Organization","name":"Connect-Consulting Company Ltd","url":baseUrl},
+        "author":{"@type":"Organization","name":"CONNECT CONSULTING"},
+        "publisher":{"@type":"Organization","name":"CONNECT CONSULTING","url":baseUrl},
         "articleSection":article.category,
         "inLanguage":"en",
         "articleBody":articleBody,
@@ -87,13 +87,13 @@
   const link = item => "article.html?slug=" + encodeURIComponent(item.slug);
 
   if (!article) {
-    document.title = "Article not found | Connect-Consulting Company Ltd";
+    document.title = "Article not found | CONNECT CONSULTING";
     setMeta('meta[name="robots"]', "noindex,follow");
-    root.innerHTML = '<div class="wrap" style="padding:80px 0 95px"><div class="eyebrow">Articles from Connect-Consulting</div><h1 style="margin:15px 0">We couldn’t find that article.</h1><p style="color:var(--muted);max-width:560px">The article may have moved or the link may be incomplete. Return to Articles to explore the available articles.</p><a class="button button-primary" href="insights.html" style="margin-top:15px">Back to Articles <span class="arrow">→</span></a></div>';
+    root.innerHTML = '<div class="wrap" style="padding:80px 0 95px"><div class="eyebrow">Articles from CONNECT CONSULTING</div><h1 style="margin:15px 0">We couldn’t find that article.</h1><p style="color:var(--muted);max-width:560px">The article may have moved or the link may be incomplete. Return to Articles to explore the available articles.</p><a class="button button-primary" href="insights.html" style="margin-top:15px">Back to Articles <span class="arrow">→</span></a></div>';
     return;
   }
 
-  document.title = article.title + " | Connect-Consulting Company Ltd";
+  document.title = article.title + " | CONNECT CONSULTING";
   setArticleMetadata(article);
   const description = document.querySelector('meta[name="description"]');
   if (description) description.setAttribute("content", article.excerpt);
@@ -106,10 +106,11 @@
   }).join("");
 
   const sources = article.sources && article.sources.length
-    ? '<section class="article-sources"><h2>Sources &amp; further reading</h2><ul>' +
+    ? '<details class="article-sources-disclosure"><summary class="sources-toggle">View Sources <span class="arrow" aria-hidden="true">↓</span></summary>' +
+      '<section class="article-sources"><h2>Sources &amp; further reading</h2><ul>' +
       article.sources.map(source => '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a>' +
         (source.note ? " — " + esc(source.note) : "") + "</li>").join("") +
-      "</ul></section>"
+      "</ul></section></details>"
     : "";
 
   const related = list.filter(item => item.slug !== article.slug && item.key === article.key).slice(0, 3);
@@ -129,9 +130,9 @@
       '<img class="article-cover" src="' + article.image + '" alt="' + esc(article.alt) + '">' +
     "</div></section>" +
     '<div class="wrap article-reading-layout"><article class="article-body">' + articleSections + sources + "</article>" +
-      '<aside class="article-side"><small>Connect-Consulting perspective</small><strong>Practical insight. Purposeful progress.</strong><p>Use these ideas as a starting point for discussion. Every organisation’s context, customers and constraints are different.</p></aside>' +
+      '<aside class="article-side"><small>CONNECT CONSULTING perspective</small><strong>Practical insight. Purposeful progress.</strong><p>Use these ideas as a starting point for discussion. Every organisation’s context, customers and constraints are different.</p></aside>' +
     "</div>" +
     '<p class="wrap article-disclaimer">This article is for general information and discussion. It is not a substitute for professional accounting, tax, legal, investment or other regulated advice. Confirm requirements and decisions with appropriately qualified advisers in the relevant jurisdiction.</p>' +
     (related.length ? '<section class="related-section"><div class="wrap"><div class="related-heading"><div><div class="eyebrow">Continue reading</div><h2>Related articles</h2></div><a href="insights.html">Browse all articles <span class="arrow" aria-hidden="true">→</span></a></div><div class="related-grid">' + relatedCards + "</div></div></section>" : "") +
-    '<section class="article-cta"><div class="wrap article-cta-inner"><div><div class="eyebrow">Put insight into practice</div><h2>Have a business question you would like to explore?</h2><p>Tell us about your priorities. Connect-Consulting can help you consider practical next steps across business development, customer experience and financial consultancy.</p></div><a class="button button-light" href="contact.html">Start a conversation <span class="arrow" aria-hidden="true">→</span></a></div></section>';
+    '<section class="article-cta"><div class="wrap article-cta-inner"><div><div class="eyebrow">Put insight into practice</div><h2>Have a business question you would like to explore?</h2><p>Tell us about your priorities. CONNECT CONSULTING can help you consider practical next steps across business development, customer experience and financial consultancy.</p></div><a class="button button-light" href="contact.html">Start a conversation <span class="arrow" aria-hidden="true">→</span></a></div></section>';
 })();

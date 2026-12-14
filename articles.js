@@ -1,4 +1,4 @@
-/* Connect-Consulting articles editorial library.
+/* CONNECT CONSULTING articles editorial library.
  * Article copy is educational and includes source links for further reading.
  * External research links are included with individual articles.
  */
