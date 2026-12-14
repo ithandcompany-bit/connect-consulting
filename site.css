@@ -1171,7 +1171,7 @@ html[data-theme="dark"] .subservice-icon{color:#a9d5d4}
 }
 
 
-/* Slightly stronger hero hierarchy for Connect-Consulting's three-pillar positioning. */
+/* Slightly stronger hero hierarchy for CONNECT CONSULTING's three-pillar positioning. */
 body .home-hero h1{font-size:33px!important;line-height:1.2!important}
 body .page-hero h1,
 body .insights-hero h1,
@@ -1187,7 +1187,7 @@ body .article-hero h1{font-size:31px!important;line-height:1.2!important}
 /* Brand preview: brighter gold details and the shorter display name. */
 :root{--gold:#d2aa5d}
 .brand-name{font-size:0!important;letter-spacing:0!important}
-.brand-name::before{content:"Connect Consulting";display:block;font:800 15px/1.12 var(--display);letter-spacing:.015em;color:inherit}
+.brand-name::before{content:"CONNECT CONSULTING";display:block;font:800 15px/1.12 var(--display);letter-spacing:.015em;color:inherit}
 .brand-name small{display:none!important}
 .brand-mark:after{width:10px;height:10px;right:4px;top:4px;box-shadow:0 0 0 2px #d2aa5d30}
 .eyebrow:before{height:2px}
@@ -1303,3 +1303,7 @@ body .newsletter-fields button{font-size:14px!important}
   body .navbar .nav-links .nav-cta{font-size:15px!important}
   body .site-footer,body .footer,body .site-footer .footer-nav,body .footer-note,body .footer-bottom{font-size:14px!important}
 }
+
+
+/* Make the two requested initial letters larger in the brand wordmark. */
+.brand-name .brand-initial{font-size:1.22em}
