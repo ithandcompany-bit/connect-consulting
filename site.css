@@ -1542,3 +1542,14 @@ html[data-theme="dark"] header.navbar .nav-links .theme-toggle:hover{background:
   header.navbar .brand,header.navbar .brand-emblem{width:68px!important;height:68px!important}
   header.navbar .menu-toggle{width:36px!important;min-width:36px!important}
 }
+
+
+/* Focused navbar corrections: regular-weight labels and clear logo layering. */
+header.navbar{z-index:1000!important}
+header.navbar .nav-inner{z-index:1000!important}
+header.navbar .brand{z-index:1001!important}
+header.navbar .brand-emblem{position:relative!important;z-index:1001!important}
+header.navbar .nav-links a:not(.nav-cta),
+header.navbar .nav-links .nav-cta{
+  font-weight:400!important;
+}
