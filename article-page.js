@@ -106,10 +106,10 @@
   }).join("");
 
   const sources = article.sources && article.sources.length
-    ? '<section class="article-sources"><h2>Sources &amp; further reading</h2><ul>' +
+    ? '<details class="article-sources"><summary class="article-sources-toggle">Sources</summary><ul>' +
       article.sources.map(source => '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a>' +
         (source.note ? " — " + esc(source.note) : "") + "</li>").join("") +
-      "</ul></section>"
+      "</ul></details>"
     : "";
 
   const related = list.filter(item => item.slug !== article.slug && item.key === article.key).slice(0, 3);
