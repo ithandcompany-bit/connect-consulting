@@ -1595,3 +1595,47 @@ body header.navbar .nav-links a.nav-cta{
 body header.navbar .brand{
   top:calc(50% + 9px)!important;
 }
+
+
+/* Final navbar polish: balanced logo, spacing and readable regular-weight labels. */
+body header.navbar .brand{
+  top:50%!important;
+  left:0!important;
+  width:84px!important;
+  height:84px!important;
+  transform:translateY(-50%)!important;
+}
+body header.navbar .brand-emblem{
+  position:relative!important;
+  width:84px!important;
+  height:84px!important;
+}
+body header.navbar .nav-links{
+  gap:clamp(18px,2vw,28px)!important;
+}
+body header.navbar .nav-links a:not(.nav-cta){
+  font-size:12px!important;
+  font-weight:400!important;
+  letter-spacing:.045em!important;
+}
+body header.navbar .nav-links .nav-cta{
+  font-size:12px!important;
+  font-weight:400!important;
+  padding-left:16px!important;
+  padding-right:16px!important;
+}
+body header.navbar .nav-links .theme-toggle{
+  margin-left:3px!important;
+}
+@media(max-width:900px){
+  body header.navbar .brand,body header.navbar .brand-emblem{
+    width:76px!important;height:76px!important;
+  }
+  body header.navbar .nav-links{gap:0!important}
+  body header.navbar .nav-links a:not(.nav-cta){font-size:12px!important}
+}
+@media(max-width:420px){
+  body header.navbar .brand,body header.navbar .brand-emblem{
+    width:68px!important;height:68px!important;
+  }
+}
