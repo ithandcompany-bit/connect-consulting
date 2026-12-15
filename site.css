@@ -1535,16 +1535,17 @@ body header.navbar .menu-toggle{display:none!important}
   body header.navbar .brand-wordmark{font-size:16px!important;gap:4px!important}
 }
 
-/* Enlarge the first C in both parts of the CONNECT CONSULTING wordmark. */
+/* Make both opening C letters visibly larger than the remaining wordmark characters. */
 body header.navbar .brand-wordmark .brand-initial{
   display:inline-block!important;
-  font-size:1.42em!important;
-  line-height:.8!important;
+  font-size:1.58em!important;
+  line-height:.78!important;
   font-weight:900!important;
-  letter-spacing:-.06em!important;
+  letter-spacing:-.07em!important;
+  vertical-align:baseline!important;
 }
 body header.navbar .brand-connect .brand-initial{color:#102b4e!important}
 body header.navbar .brand-consulting .brand-initial{color:#c79a50!important}
 @media(max-width:900px){
-  body header.navbar .brand-wordmark .brand-initial{font-size:1.4em!important}
+  body header.navbar .brand-wordmark .brand-initial{font-size:1.5em!important}
 }
