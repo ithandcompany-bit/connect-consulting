@@ -1556,15 +1556,23 @@ html[data-theme="dark"] .insights-subscribe-panel{
 }
 html[data-theme="dark"] .insights-subscribe-panel p{color:#c4d0db}
 
-/* Use regular-weight text in every button and button-style link site-wide. */
-body button,
-body button *,
-body input[type="button"],
-body input[type="submit"],
-body input[type="reset"],
-body .button,
-body .button *,
-body .nav-cta,
-body .nav-cta *{
+
+
+/* Final button weight override: apply after every button component rule. */
+html body .navbar .nav-links .nav-cta,
+html body .button,
+html body button,
+html body .newsletter-fields button,
+html body .load-more,
+html body .site-pref-btn,
+html body .testimonial-control,
+html body input[type="button"],
+html body input[type="submit"],
+html body input[type="reset"]{
+  font-weight:400!important;
+}
+html body .navbar .nav-links .nav-cta *,
+html body .button *,
+html body button *{
   font-weight:400!important;
 }
