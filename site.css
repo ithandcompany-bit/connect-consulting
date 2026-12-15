@@ -1337,6 +1337,7 @@ body .article-body h2,
 body .about-cta h2,
 body .insights-feature-copy h2,
 body .insights-cta h2,
+body .article-cta h2,
 body .related-heading h2{
   font-size:clamp(25px,2.4vw,30px)!important;
   font-weight:500!important;
@@ -1353,6 +1354,7 @@ body .purpose-card h3,
 body .related-card h3,
 body .service-tile h3,
 body .service-cta h3,
+body .footer h3,
 body .footer-nav h3,
 body .footer-newsletter h3{
   font-size:clamp(18px,1.35vw,20px)!important;
