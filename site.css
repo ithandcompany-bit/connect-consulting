@@ -1779,3 +1779,17 @@ html body header.navbar nav.nav-links > button.theme-toggle{
  html body header.navbar .brand-wordmark .brand-connect,
  html body header.navbar .brand-wordmark .brand-consulting{font-size:16px!important}
 }
+
+
+/* Active navigation link: gold text only, never a filled background. */
+html body header.navbar nav.nav-links > a[aria-current="page"]:not(.nav-cta),
+html body header.navbar nav.nav-links > a.active:not(.nav-cta),
+html body header.navbar nav.nav-links > a[aria-current="page"]:not(.nav-cta):hover{
+  background:transparent!important;
+  background-color:transparent!important;
+  color:hsl(45 95% 50%)!important;
+  border:0!important;
+  border-bottom:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
