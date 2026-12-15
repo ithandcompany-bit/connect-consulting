@@ -1550,3 +1550,36 @@ body header.navbar .brand-consulting .brand-initial{color:hsl(45 95% 50%)!import
 @media(max-width:900px){
   body header.navbar .brand-wordmark .brand-initial{font-size:1.7em!important}
 }
+
+
+/* Final explicit wordmark sizing: 14px text with enlarged opening Cs. */
+:root{--gold:hsl(45 95% 50%)!important}
+body header.navbar .brand-wordmark,
+body header.navbar .brand-wordmark .brand-connect,
+body header.navbar .brand-wordmark .brand-consulting{
+  font-size:14px!important;
+  font-weight:600!important;
+  line-height:1!important;
+  font-variant:normal!important;
+  letter-spacing:.015em!important;
+}
+body header.navbar .brand-wordmark .brand-initial{
+  font-size:25.2px!important;
+  font-weight:900!important;
+  line-height:.78!important;
+  letter-spacing:-.08em!important;
+}
+body header.navbar .brand-connect{color:#102b4e!important}
+body header.navbar .brand-consulting{color:hsl(45 95% 50%)!important}
+@media(max-width:900px){
+  body header.navbar .brand-wordmark,
+  body header.navbar .brand-wordmark .brand-connect,
+  body header.navbar .brand-wordmark .brand-consulting{font-size:12px!important}
+  body header.navbar .brand-wordmark .brand-initial{font-size:20.4px!important}
+}
+@media(max-width:420px){
+  body header.navbar .brand-wordmark,
+  body header.navbar .brand-wordmark .brand-connect,
+  body header.navbar .brand-wordmark .brand-consulting{font-size:10.67px!important}
+  body header.navbar .brand-wordmark .brand-initial{font-size:18.14px!important}
+}
