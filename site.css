@@ -1306,4 +1306,102 @@ body .newsletter-fields button{font-size:14px!important}
 
 
 /* Make the two requested initial letters larger in the brand wordmark. */
-.brand-name .brand-initial{font-size:1.22em}
+.brand-name .brand-initial{font-size:1.22em;color:var(--gold)}
+
+
+/* Consistent, restrained typography across all site pages. */
+:root{--gold:#d9b45e}
+body{font-size:15px!important}
+body h1,
+body .home-hero h1,
+body .page-hero h1,
+body .insights-hero h1,
+body .article-hero h1{
+  font-size:clamp(32px,3vw,38px)!important;
+  font-weight:500!important;
+  line-height:1.2!important;
+  letter-spacing:-.025em!important;
+}
+body h2,
+body .section-head h2,
+body .home-about-copy h2,
+body .services-intro h2,
+body .approach-teaser h2,
+body .hybrid-copy h2,
+body .difference-copy h2,
+body .examples-heading h2,
+body .home-contact h2,
+body .service-sticky h2,
+body .service-detail h2,
+body .article-body h2,
+body .about-cta h2,
+body .insights-feature-copy h2,
+body .insights-cta h2,
+body .related-heading h2{
+  font-size:clamp(25px,2.4vw,30px)!important;
+  font-weight:500!important;
+  line-height:1.25!important;
+  letter-spacing:-.025em!important;
+}
+body h3,
+body .service-card h3,
+body .case h3,
+body .topic-copy h3,
+body .step h3,
+body .subservice-copy h3,
+body .purpose-card h3,
+body .related-card h3,
+body .service-tile h3,
+body .service-cta h3,
+body .footer-nav h3,
+body .footer-newsletter h3{
+  font-size:clamp(18px,1.35vw,20px)!important;
+  font-weight:500!important;
+  line-height:1.35!important;
+  letter-spacing:-.02em!important;
+}
+body h4,body h5,body h6{
+  font-size:17px!important;
+  font-weight:500!important;
+  line-height:1.4!important;
+}
+body p,
+body p:not(.footer-about p):not(.footer-newsletter p):not(.feature-copy p):not(.article-copy p):not(.form-note):not(.subscribe-note):not(.article-disclaimer),
+body .prose p,
+body .article-body p{
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+body .about-cutout strong{
+  font-size:18px!important;
+  font-weight:400!important;
+  line-height:1.45!important;
+}
+body .purpose-description{
+  max-width:475px;
+  margin:0!important;
+  color:#fff!important;
+  font-size:15px!important;
+  font-weight:400!important;
+  line-height:1.7!important;
+  position:relative;
+  z-index:1;
+}
+.article-sources{border-left-color:var(--gold)}
+.article-sources-toggle{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+  list-style:none;
+  border:0;
+  border-radius:4px;
+  padding:11px 15px;
+  background:var(--navy);
+  color:#fff;
+  font:500 14px/1.4 var(--sans);
+}
+.article-sources-toggle::-webkit-details-marker{display:none}
+.article-sources-toggle:after{content:"+";color:var(--gold);font-size:18px;line-height:1}
+.article-sources[open] .article-sources-toggle:after{content:"−"}
+.article-sources ul{margin:18px 0 0}
