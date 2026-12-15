@@ -1589,3 +1589,9 @@ body header.navbar .nav-links a.nav-cta{
 @media(max-width:420px){
   body header.navbar .brand-emblem{width:68px!important;height:68px!important}
 }
+
+
+/* Keep the overhanging logo fully inside the webpage viewport at the top. */
+body header.navbar .brand{
+  top:calc(50% + 9px)!important;
+}
