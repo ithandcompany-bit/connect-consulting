@@ -1453,3 +1453,16 @@ html[data-theme="dark"] .navbar .theme-toggle{background:#102338!important;borde
 html[data-theme="dark"] .navbar .menu-toggle{background:transparent!important;color:#fff!important}
 @media(max-width:900px){html[data-theme="dark"] .navbar .nav-links{background:#102338!important;border-color:#31465a!important}html[data-theme="dark"] .navbar .nav-links a:not(.nav-cta){color:#eef3f7!important;border-bottom-color:#31465a!important}html[data-theme="dark"] .navbar .nav-links a:not(.nav-cta)[aria-current="page"]{color:#d9b45e!important;background:transparent!important}}
 
+
+
+/* Keep Contact Us teal even when it is the current page. */
+.navbar .nav-links .nav-cta[aria-current="page"]{
+  background:#167e83!important;
+  border-color:#167e83!important;
+  color:#fff!important;
+}
+.navbar .nav-links .nav-cta[aria-current="page"]:hover{
+  background:#116e73!important;
+  border-color:#116e73!important;
+  color:#fff!important;
+}
