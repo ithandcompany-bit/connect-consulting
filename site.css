@@ -1576,3 +1576,62 @@ html body .button *,
 html body button *{
   font-weight:400!important;
 }
+
+/* Homepage audience list: Who We Serve. */
+.who-we-serve{
+  padding:78px 0 82px;
+  background:#f8f9f7;
+  border-top:1px solid var(--line);
+}
+.who-we-serve-grid{
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:72px;
+  align-items:start;
+}
+.who-we-serve-heading .eyebrow{margin-bottom:16px}
+.who-we-serve-heading h2{
+  max-width:380px;
+  font-size:clamp(28px,3vw,38px);
+  font-weight:500;
+  line-height:1.25;
+}
+.who-we-serve-list{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0 34px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.who-we-serve-list li{
+  position:relative;
+  padding:15px 0 15px 20px;
+  border-bottom:1px solid var(--line);
+  color:var(--ink);
+  font-size:14px;
+  line-height:1.55;
+}
+.who-we-serve-list li:before{
+  content:"";
+  position:absolute;
+  top:24px;
+  left:0;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--gold);
+}
+html[data-theme="dark"] .who-we-serve{
+  background:#122438;
+  border-color:#30465b;
+}
+html[data-theme="dark"] .who-we-serve-list li{
+  color:#e6edf3;
+  border-color:#30465b;
+}
+@media(max-width:700px){
+  .who-we-serve{padding:62px 0}
+  .who-we-serve-grid{grid-template-columns:1fr;gap:22px}
+  .who-we-serve-list{grid-template-columns:1fr}
+}
